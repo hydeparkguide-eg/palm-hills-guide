@@ -1,0 +1,20 @@
+{
+  "name": "Broker",
+  "short_name": "Broker",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#0f1f1a",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/"
+}
