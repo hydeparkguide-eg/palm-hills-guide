@@ -178,11 +178,11 @@ header.site .top-cta{order:3}
   .hero .actions .btn.ghost{display:none}
   footer.site{padding-bottom:104px}
   /* tables as cards */
-  .tbl{display:block;width:100%;min-width:0;border:0}
-  .tbl thead{display:none}
-  .tbl tbody{display:block}
-  .tbl tr{display:block;border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 12px;background:#fff}
-  .tbl td{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:7px 0;border:0;font-size:15.5px;text-align:end}
-  .tbl td::before{content:attr(data-label);color:var(--muted);font-weight:600;text-align:start;flex:0 0 45%}
+  table.tbl{display:block;width:100%;min-width:0;border:0}
+  table.tbl thead{display:none}
+  table.tbl tbody{display:block}
+  table.tbl tr{display:block;border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 12px;background:#fff}
+  table.tbl td{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:7px 0;border:0;font-size:15.5px;text-align:end}
+  table.tbl td::before{content:attr(data-label);color:var(--muted);font-weight:600;text-align:start;flex:0 0 45%}
   .tbl-wrap{overflow:visible}
 }
