@@ -193,3 +193,11 @@ header.site .top-cta{order:3}
 .toc-inline ol{margin:0;padding-inline-start:20px;display:grid;gap:8px}
 .toc-inline a{color:var(--ink);font-size:15.5px;text-decoration:none;border-bottom:1px solid rgba(18,69,49,.18)}
 @media (min-width:721px){.toc-inline ol{grid-template-columns:1fr 1fr}}
+
+/* font-scale pass */
+@media (max-width:720px){
+  header.site .top-cta{font-size:14px}
+  .kicker{font-size:14px}
+  footer.site p,footer.site li{font-size:15px}
+  .tbl td{font-size:16px}
+}
