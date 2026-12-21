@@ -137,3 +137,6 @@ footer.site .sig b{color:#fff}
 .hero.compact .inner{padding:42px 0 34px;max-width:780px}
 .crumb{font-size:13.5px;color:#cfe0d8;margin-bottom:10px}
 .crumb a{color:#eaf4ef;border:0}
+
+footer.site a{color:#e6dcc4;text-decoration:none;border-bottom:1px solid rgba(230,220,196,.3)}
+footer.site a:hover{color:#fff;border-bottom-color:#fff}
