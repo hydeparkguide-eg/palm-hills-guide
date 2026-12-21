@@ -186,3 +186,10 @@ header.site .top-cta{order:3}
   table.tbl td::before{content:attr(data-label);color:var(--muted);font-weight:600;text-align:start;flex:0 0 45%}
   .tbl-wrap{overflow:visible}
 }
+
+/* inline TOC (mobile page length fix) */
+.toc-inline{max-width:820px;margin:0 auto 26px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.toc-inline b{display:block;font-size:15px;color:var(--brand);margin-bottom:10px}
+.toc-inline ol{margin:0;padding-inline-start:20px;display:grid;gap:8px}
+.toc-inline a{color:var(--ink);font-size:15.5px;text-decoration:none;border-bottom:1px solid rgba(18,69,49,.18)}
+@media (min-width:721px){.toc-inline ol{grid-template-columns:1fr 1fr}}
