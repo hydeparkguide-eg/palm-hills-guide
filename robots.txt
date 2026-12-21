@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://palm-hills-guide.onrender.com/sitemap.xml
