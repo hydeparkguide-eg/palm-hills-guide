@@ -203,8 +203,8 @@ header.site .top-cta{order:3}
 }
 
 /* touch-target pass */
-.toc-inline a{display:flex;align-items:center;min-height:44px;padding:6px 0}
-.toc-inline li{margin:0}
+.toc-inline a{display:flex;align-items:center;min-height:48px;width:100%;box-sizing:border-box;padding:6px 0}
+.toc-inline li{margin:0;display:block}
 footer.site a,.pager a{min-height:44px;display:inline-flex;align-items:center}
 
 /* toc-num pass */
