@@ -210,3 +210,16 @@ footer.site a,.pager a{min-height:44px;display:inline-flex;align-items:center}
 /* toc-num pass */
 .toc-inline ol{list-style:none;margin:0;padding:0}
 .toc-inline .n{color:var(--brand);font-weight:700;margin-inline-end:6px}
+
+/* footer-compact pass */
+.fbar{display:flex;gap:26px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.fbrand{max-width:520px}
+.fside{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.fbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;background:#25D366;color:#fff;font-weight:700;font-size:16px;text-decoration:none}
+.ftel{margin:0;font-size:16px;color:#c3d2cb}
+.ftel b{color:#fff}
+@media (max-width:720px){
+  .fbar{flex-direction:column;gap:16px}
+  footer.site{padding:22px 0 18px}
+  .fbtn{width:100%}
+}
