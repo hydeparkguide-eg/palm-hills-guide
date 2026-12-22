@@ -206,3 +206,7 @@ header.site .top-cta{order:3}
 .toc-inline a{display:flex;align-items:center;min-height:44px;padding:6px 0}
 .toc-inline li{margin:0}
 footer.site a,.pager a{min-height:44px;display:inline-flex;align-items:center}
+
+/* toc-num pass */
+.toc-inline ol{list-style:none;margin:0;padding:0}
+.toc-inline .n{color:var(--brand);font-weight:700;margin-inline-end:6px}
