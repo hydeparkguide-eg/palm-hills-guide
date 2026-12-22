@@ -223,3 +223,6 @@ footer.site a,.pager a{min-height:44px;display:inline-flex;align-items:center}
   footer.site{padding:22px 0 18px}
   .fbtn{width:100%}
 }
+
+/* footer whatsapp text link */
+.fwa{color:#fff;font-size:16px;text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
